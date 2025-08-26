@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feriados de Chile</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header text-center">
+            <h1><i class="fas fa-calendar-alt me-2"></i>Feriados de Chile</h1>
+            <p class="lead">Consulta los feriados del año actual en Chile</p>
+            <p class="mb-0">Año: <span id="current-year"></span></p>
+        </div>
+
+        <div class="row mb-4">
+            <div class="col-md-4">
+                <div class="stat-box">
+                    <div class="stat-number" id="total-holidays">0</div>
+                    <div class="stat-label">Total de Feriados</div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="stat-box">
+                    <div class="stat-number" id="irrenunciables">0</div>
+                    <div class="stat-label">Feriados Irrenunciables</div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="stat-box">
+                    <div class="stat-number" id="civil-holidays">0</div>
+                    <div class="stat-label">Feriados Civiles</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card mb-4">
+            <div class="card-header">
+                <i class="fas fa-wrench me-2"></i>Selecciona el método para obtener los datos
+            </div>
+            <div class="card-body">
+                <div class="d-flex flex-wrap gap-2">
+                    <button id="jquery-btn" class="btn btn-primary method-btn">
+                        <i class="fab fa-js me-2"></i>Usar jQuery
+                    </button>
+                    <button id="fetch-btn" class="btn btn-success method-btn">
+                        <i class="fas fa-code me-2"></i>Usar Fetch API
+                    </button>
+                    <button id="axios-btn" class="btn btn-info method-btn">
+                        <i class="fas fa-bolt me-2"></i>Usar Axios
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="loader" id="loader"></div>
+
+        <div class="card d-none" id="results-card">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <span><i class="fas fa-list me-2"></i>Feriados</span>
+                <div class="form-check form-switch">
+                    <input class="form-check-input" type="checkbox" id="irrenunciable-filter">
+                    <label class="form-check-label" for="irrenunciable-filter">Solo irrenunciables</label>
+                </div>
+            </div>
+            <div class="card-body p-0">
+                <div class="table-responsive">
+                    <table class="table table-hover table-striped mb-0">
+                        <thead class="fixed-header">
+                            <tr>
+                                <th>Fecha</th>
+                                <th>Día de la semana</th>
+                                <th>Nombre</th>
+                                <th>Tipo</th>
+                                <th>Irrenunciable</th>
+                            </tr>
+                        </thead>
+                        <tbody id="holidays-table-body">
+                            <!-- Los datos se insertarán aquí -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div class="alert alert-warning mt-4 d-none" id="error-alert">
+            <i class="fas fa-exclamation-triangle me-2"></i>
+            <span id="error-message"></span>
+        </div>
+
+        <footer>
+            <p>Datos obtenidos de <a href="https://www.feriadosapp.com/api/" target="_blank">FeriadosApp API</a></p>
+            <p>© <span id="footer-year"></span> - Feriados de Chile</p>
+        </footer>
+    </div>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Axios -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

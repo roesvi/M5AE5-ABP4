@@ -1,0 +1,92 @@
+body {
+    background-color: #f8f9fa;
+    padding-top: 20px;
+    padding-bottom: 40px;
+}
+.header {
+    background: linear-gradient(135deg, #0d47a1 0%, #1976d2 100%);
+    color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    border: none;
+}
+.card-header {
+    background-color: #f1f8ff;
+    border-bottom: 1px solid #d1e7ff;
+    font-weight: 600;
+}
+.method-btn {
+    transition: all 0.3s ease;
+}
+.method-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+.table-hover tbody tr:hover {
+    background-color: rgba(13, 71, 161, 0.05);
+}
+.holiday-date {
+    font-weight: 500;
+    color: #0d47a1;
+}
+.holiday-title {
+    font-weight: 500;
+}
+.holiday-type {
+    font-size: 0.85rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    background-color: #e3f2fd;
+    color: #1565c0;
+}
+.fixed-header {
+    position: sticky;
+    top: 0;
+    background-color: white;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.loader {
+    display: none;
+    width: 50px;
+    height: 50px;
+    border: 5px solid #f3f3f3;
+    border-top: 5px solid #0d47a1;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 20px auto;
+}
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+.stat-box {
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+    background-color: #e3f2fd;
+    margin-bottom: 20px;
+}
+.stat-number {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #0d47a1;
+}
+.stat-label {
+    font-size: 0.9rem;
+    color: #546e7a;
+}
+footer {
+    margin-top: 40px;
+    padding: 20px 0;
+    color: #546e7a;
+    font-size: 0.9rem;
+    text-align: center;
+}
